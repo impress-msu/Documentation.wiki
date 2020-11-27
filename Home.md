@@ -1,7 +1,7 @@
 # Welcome to IMRPESS MSU's Documentation Wiki!
 
-This repository's wiki serves as the NEST project-wide wiki for Mississippi State University's IMPRESS Lab. This should serve as the first stop to understanding the organization's reposititories, and it outlines the large scale purpose and requirements of the NEST project at large.
-If any discrepancy is found between this wiki and a repo's ReadMe, the repo's local documentation takes precedence.
+This repository's wiki serves as the NEST project-wide wiki for Mississippi State University's IMPRESS Lab. This should serve as the first stop to understanding the organization's reposititories, and it outlines the large scale purpose and requirements of the NEST project at large.\
+If any discrepancy is found between this wiki and a repo's ReadMe, the repo's local documentation takes precedence.\
 ~~To see the documentation in a webview, go to the GitHub page [here](https://impress-msu.github.io/).~~**Deprecated**
 
 \
