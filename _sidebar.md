@@ -1,17 +1,17 @@
-[:house_with_garden: Home page](Home.md)
+[:house_with_garden: Home page](https://github.com/impress-msu/Documentation/wiki)
 
 [//]: # (For icons go here: https://utf8-icons.com/)
 [//]: # (For emojis go here: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md#github-custom-emoji)
 
 \
 :briefcase: General Project
-- [About](General/About.md)
-- [Contacts](General/Contacts.md)
+- [About](https://github.com/impress-msu/Documentation/wiki/About)
+- [Contacts](https://github.com/impress-msu/Documentation/wiki/Contacts)
 - :construction: Requirements
-  - [:clipboard: Requirements specification template ](General/Requirements/Template.md)
-  - [External interfaces](General/Requirements/ExternalInterfaces.md)
-  - [Physical systems](General/Requirements/PhysicalSystems.md)
-  - [PLC interface](General/Requirements/PlcInterface.md)
+  - [:clipboard: Requirements specification template](https://github.com/impress-msu/Documentation/wiki/RequirementsTemplate)
+  - [External interfaces](https://github.com/impress-msu/Documentation/wiki/ExternalInterfaces)
+  - [Physical systems](https://github.com/impress-msu/Documentation/wiki/PhysicalSystems)
+  - [PLC interface](https://github.com/impress-msu/Documentation/wiki/PlcInterface)
 
 \
 :card_file_box: Repositories
@@ -20,3 +20,4 @@
 - NestDebugServer
 - DroneAutomation
 - Documentation
+- [:clipboard: Repository template](https://github.com/impress-msu/Documentation/wiki/RepoTemplate)
