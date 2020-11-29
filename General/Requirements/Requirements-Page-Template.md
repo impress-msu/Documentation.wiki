@@ -12,7 +12,7 @@
   - [Matching behavioral processes to implementation diagrams (Documentation#5 :x:)](#matching-behavioral-processes-to-implementation-diagrams-documentation5-x)
 
 ## Purpose
-The purpose of this template is to promote consistent and well documented requirements. Requirements should provide value, be implementation independent _(mostly)_, and have defined completion criteria.\
+The purpose of this template is to promote consistent and well documented project requirements. Project requirements should provide value, be implementation independent _(mostly)_, and have defined completion criteria. These project requirements also have their own internal requirements indicating hwo they should be carried out and when they are considered complete.  
 
 ## Glossary
 | Term | Defintion |
