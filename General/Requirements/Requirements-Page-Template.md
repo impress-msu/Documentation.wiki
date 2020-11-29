@@ -1,5 +1,3 @@
-**_TODO: Create requirements template that also explains how to use the template_**
-<!-- # Template and Explanation of Requirements Specifications  -->
 
 - [Purpose](#purpose)
 - [Glossary](#glossary)
