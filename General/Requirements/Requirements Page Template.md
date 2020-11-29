@@ -59,7 +59,45 @@ or
 | \<Non-functional requirements>
 |
 | **Acceptance criteria:**
-| \<.Acceptance criteria>
+| \<Acceptance criteria>
 <br/>
 
 ## Examples
+
+---
+### [Tests] PLC Server Mock (NestServer#6 :x:) <!-- omit in toc -->
+ - **Priority:** :one:
+ - **As a** project maintainer,<br/> **I want** a stand-in for for the PLC,<br/> **so I can** verify the project's operations safely.
+ - **It must:**
+   + [ ] Handle future expansions
+   + [ ] Handle calls in under 100ms
+ - **Acceptance criteria:**
+   * [ ] Server can trigger each input
+   * [ ] Mock can replicate every PLC configuration
+   * [ ] Server can recognize changes in each mock output <!-- omit in toc -->
+---
+
+or
+
+| [Tests] PLC server Mock (NestServer#6 :x:)
+| ---
+| **Priority:** :one:
+| **As a** project maintainer,<br/> **I want** a stand-in for for the PLC,<br/> **so I can** verify the project's operations safely.
+| **It must** be capable of future expansions and handle PLC calls in under 100ms.
+| **It is finished when** the server can trigger each input, the mock can replicate every PLC configuration, and the server can recognize changes in each mock output.
+
+or
+
+| [Tests] PLC server Mock (NestServer#6 :x:)
+| ---
+| **Priority:** :one:
+| **As a** project maintainer,<br/> **I want** a stand-in for for the PLC,<br/> **so I can** verify the project's operations safely.
+| 
+| **Non-functional requirements:**
+| - Handle future expansions
+| - Handle calls in under 100ms
+|
+| **Acceptance criteria:**
+| - The server can trigger each input
+| - The mock can replicate every PLC configuration
+| - The server can recognize changes in each mock output
