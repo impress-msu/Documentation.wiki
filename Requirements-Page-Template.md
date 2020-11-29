@@ -54,10 +54,10 @@ or
 | ---
 | **Priority:** \<Priority :zero:-:four:>
 | **As a** \<Client>,<br/> **I want** \<Desire>,<br/> **so I can** \<Value>.
-| 
+| |
 | **Non-functional requirements:**
 | \<Non-functional requirements>
-|
+| |
 | **Acceptance criteria:**
 | \<Acceptance criteria>
 <br/>
@@ -92,11 +92,11 @@ or
 | ---
 | **Priority:** :one:
 | **As a** project maintainer,<br/> **I want** a stand-in for for the PLC,<br/> **so I can** verify the project's operations safely.
-| 
+| |
 | **Non-functional requirements:**
 | - Handle future expansions
 | - Handle calls in under 100ms
-|
+| |
 | **Acceptance criteria:**
 | - The server can trigger each input
 | - The mock can replicate every PLC configuration
