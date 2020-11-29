@@ -119,7 +119,7 @@ or
 ---
 
 ### Matching behavioral processes to implementation diagrams (Documentation#5 :x:)
- - **Priority:** :four:
+ - **Priority:** :three:
  - **As a** project manager,<br/> **I want** the process boxes in the behavioral diagrams to have matching implementation diagrams,<br/> **so I can** understand how the project handles each of its flows.
  - **It must:**
  - **Acceptance criteria:**
