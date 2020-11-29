@@ -64,10 +64,10 @@ or
 | ---
 | **Priority:** \<Priority :zero:-:four:>
 | **As a** \<Client>,<br/> **I want** \<Desire>,<br/> **so I can** \<Value>.
-| 
+| |
 | **Non-functional requirements:**
 | \<Non-functional requirements>
-|
+| |
 | **Acceptance criteria:**
 | \<Acceptance criteria>
 -->
