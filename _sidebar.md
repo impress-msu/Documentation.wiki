@@ -8,7 +8,7 @@
 - [About](https://github.com/impress-msu/Documentation/wiki/About)
 - [Contacts](https://github.com/impress-msu/Documentation/wiki/Contacts)
 - :construction: Requirements
-  - [:clipboard: Requirements specification template](https://github.com/impress-msu/Documentation/wiki/Requirements-Page-Template)
+  - [:clipboard: Requirement template](https://github.com/impress-msu/Documentation/wiki/Requirements-Page-Template)
   - [External interfaces](https://github.com/impress-msu/Documentation/wiki/External-Interface-Requirements)
   - [Physical systems](https://github.com/impress-msu/Documentation/wiki/Physical-System-Requirements)
   - [PLC interface](https://github.com/impress-msu/Documentation/wiki/PLC-Interface-Requirements)
