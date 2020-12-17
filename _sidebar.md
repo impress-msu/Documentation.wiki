@@ -15,7 +15,7 @@
 
 \
 :card_file_box: Repositories
-- NestApp
+- [NestApp](https://github.com/impress-msu/Documentation/wiki/NestApp)
 - NestServer
 - NestDebugServer
 - DroneAutomation
