@@ -1,4 +1,4 @@
-## [Repo available here](https://github.com/impress-msu/NestApp)
+### [Repo available here](https://github.com/impress-msu/NestApp)
 
 - [Purpose](#purpose)
       - [Goals](#goals)
@@ -27,11 +27,11 @@ The project is meant to be used out in the field with the operator outside and a
 * The app works for a vast majority of devices with different operating systems, hardware, and screen sizes
 * Android app interface is consistent with the web interface
 #### Past contributors
-> Spencer Barnes |Email: SWilliamBarnes@gmail.com|GitHub: SpencerWBarnes|
+> Spencer Barnes |Email: SWilliamBarnes@gmail.com|GitHub: SpencerWBarnes|\
 > Wrote v2. Used a heavy focus on web technology.
 
-> Lauren Orsini |GitHub: LPJune|
-> Claudia Nelson |GitHub: ClaudiaaReneee|
+> Lauren Orsini |GitHub: LPJune|\
+> Claudia Nelson |GitHub: ClaudiaaReneee|\
 > Wrote v1. Used a heavy focus on Kotlin and used fragments and activities to maintain connections and UI updates.
 
 <br/>
@@ -80,19 +80,18 @@ From the NestMonitor page the user will have access to all input controls, video
 #### Installation of source code and onto an Android device step-by-step
 1) Install [Android Studio](https://developer.android.com/studio/) on your development machine
 2) Clone this repo's source code
-   1) Install [git](https://git-scm.com/downloads) (and [github](https://desktop.github.com/) if you would like a nicer GUI)
+   1) Install [git](https://git-scm.com/downloads) (and [github desktop](https://desktop.github.com/) if you would like a nicer GUI)
    2) Clone the repo using the UI or via command line with git
 3) Launch the app source code in Android Studio on a computer with a USB port
 4) Point code building an Android device
    1) **Either:** Connect a physical Android device via USB, accept persmissions to allow computer to write to the device, and set Android Studio to be pointing to the Android device in the debug bar
    2) **Or:** In the Android Studio debug bar, select an Android device you would like to emulate and install or set-up the virtual device
 5) Allow gradle to complete its build process in Android Studio (visible on the bottom status bar)
-6) With gradle complete and Android Studio pointing to the correct device, hit the green play button to install and debug
+6) With gradle complete and Android Studio pointing to the correct device, hit the green play button to install and launch on the device
 
 ### Execution
 #### Manual Testing
 Run the app so the developer can manually manipulate and test the app as if they were an end user.  
-\
 **With debugger:** Follow the installation steps above, with the final step to click the green arrow with the debug option.
 **Without debugger:** Follow the installation steps above, with the final step to click the hollow green arrow without the debug option. Or click the app after it has been initially installed which can be done connected or disconnected from the development machine.   
 
@@ -121,6 +120,7 @@ Run the app so the developer can manually manipulate and test the app as if they
 The app as of v2.0 uses a thin client structure. This is to offload dependency from the app to the NestMonitor web view: improving the cross-platform ability of the UI, centralizing all UI interactions to one system, and shifting to a more mature technology.  
 \
 The app uses HTTP and JavaScript to render its offline UI rather than Kotlin and .xml layouts to improve the consistency between the app's UI and the NestMonitor both in looks and technology. By limiting the use of Kotlin, the project focuses on HTTP, JavaScript, Jinja2, Python, and Flask which are more mature and well documented. In addition, these technologies are more likely to be familiar and accessible for future developers.
+
 \<TODO: Technical topics, useful resources>
 
 
