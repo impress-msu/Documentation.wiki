@@ -15,9 +15,10 @@
 
 \
 :card_file_box: Repositories
+- [Repository breakdown](https://github.com/impress-msu/Documentation/wiki/Repository-Breakdown)
 - [NestApp](https://github.com/impress-msu/Documentation/wiki/NestApp)
 - NestServer
-- NestDebugServer
+- NestMonitor
 - DroneAutomation
 - Documentation
 - [:clipboard: Repository template](https://github.com/impress-msu/Documentation/wiki/Repository-Page-Template)

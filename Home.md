@@ -17,10 +17,10 @@ Goals of this wiki:
 
 \
 Currently active repositories include:
-* **NestServer**: Manages all interactions within the NEST and exposes it as an API
+* **NestServer**: Manages all interactions to the NEST hardware through an exposed API
 * **DroneAutomation**: Various scripts to control drone liftoff, flight, landing, data upload, and battery exchanging
 * **NestApp**: Native android app to interface with the server in the NEST
-* **NestDebugServer**: Onboard service on the NEST server to aid in testing
+* **NestMonitor**: Web server that provides a UI that calls the NestServer's API 
 * **Documentation**: Collection of documents, diagrams, and images related to NEST
 
 \
