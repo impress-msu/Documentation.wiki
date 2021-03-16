@@ -34,12 +34,13 @@ Replace all instances of `<Property>` items with their actual content.\
 
 ---
 ### \<Name>
- - **Type:** \<`Impact` or `Constraint`>
- - **Agent:** \<Agent>
- - **The agent requires the Nest software to** \<Goal>
- - **Glossary**:
-   * **\<Key word>** - \<Basic definition>
- - \<Detailed explanation>
+- **Type:** \<`Impact` or `Constraint`>
+- **Agent:** \<Agent>
+- **The agent requires the Nest software to** \<Goal>
+- **Glossary**:
+  * **\<Key word>** - \<Basic definition>
+- **Explanation:**
+\<Detailed explanation>
 
 ---
 
@@ -49,22 +50,23 @@ Replace all instances of `<Property>` items with their actual content.\
 
 ---
 ### Android app
- - **Type:** `Constraint`
- - **Agent:** User
- - **The agent requires the Nest software to** provide an installable stand-alone mobile app for Android for input and output.
- - **Glossary**:
-   * **Installable** - it must be able to be installed from an APK
-   * **Stand-alone** - it must not be dependent on other applications on the device to operate
-   * **Input and output** - able to invoke all functionality and receive all outgoing information available to users
-   * **Android** - any device with Android OS 6.0 or newer
- - The mobile app must be able to execute all user-facing operations and receive all user-facing data outputs. Use of the mobile Android device must not hinder or restrict how the user can use the Nest software. The client device is likely to be a tablet, but it must also be compatible with a phone. The mobile app may not be reliant on a browser such as a web page or portable web application. 
+- **Type:** `Constraint`
+- **Agent:** User
+- **The agent requires the Nest software to** provide an installable stand-alone mobile app for Android for input and output.
+- **Glossary**:
+  * **Installable** - it must be able to be installed from an APK
+  * **Stand-alone** - it must not be dependent on other applications on the device to operate
+  * **Input and output** - able to invoke all functionality and receive all outgoing information available to users
+  * **Android** - any device with Android OS 6.0 or newer
+- **Explanation:**
+The mobile app must be able to execute all user-facing operations and receive all user-facing data outputs. Use of the mobile Android device must not hinder or restrict how the user can use the Nest software. The client device is likely to be a tablet, but it must also be compatible with a phone. The mobile app may not be reliant on a browser such as a web page or portable web application. 
 
 ---
 ### Motor operations
- - **Type:** `Impact`
- - **Agent:** Nest trailer motors
- - **The agent requires the Nest software to** invoke or power the motors to open or close the doors, roof, rail system, and lift system.
- - **Glossary**:
+- **Type:** `Impact`
+- **Agent:** Nest trailer motors
+- **The agent requires the Nest software to** invoke or power the motors to open or close the doors, roof, rail system, and lift system in a safe and consistent manner.
+- **Glossary**:
    * **Nest trailer** - the two-axle tow trailer with custom hardware for Nest operation
    * **Doors** - the two loading doors on the end of the trailer
    * **Roof** - the sliding cover mounted to the top of the trailer
@@ -72,6 +74,11 @@ Replace all instances of `<Property>` items with their actual content.\
    * **Lift system** - the raising platform mounted under the roof and extends out of the roof
    * **Open** - an extended, lifted, or open position
    * **Closed** - a retracted, lowered, or closed position; the same used while storing the trailer 
- - The Nest software has a central purpose of being able to control the state of the Nest trailer motors. It must be able to both open and close each motor system. Not every possible configuration must be supported, but there must exist at least one configuration where each motor system can achieve either state.
+   * **Safe** - no physical components will make contact with damaging force or damage the electrical system
+   * **Consistent** - given the same physical configuration, the Nest software can achieve the same operation every time
+- **Explanation:**
+The Nest software has a central purpose of being able to control the state of the Nest trailer motors. It must be able to both open and close each motor system. Not every possible configuration must be supported, but there must exist at least one configuration where each motor system can achieve either state.
+Configurations that would cause the motor systems to cause damage to either the physical or electrical components must be denied and prevented. The unacceptable configurations listed as follows: opening the rail with closed doors, closing doors with an open rail, opening the lift with a closed roof, closing the roof with an open lift.
+
 
 ---
