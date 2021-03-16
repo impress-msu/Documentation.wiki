@@ -29,3 +29,8 @@ The server also houses a hardware wrapper for video feeds (from cameras and to o
 This repo serves as a UI wrapper for the `NestServer`. It is extremely tightly coupled with the `NestServer`.
 
 The server provides a variety of webpages that can act independently allowing the client to make easily make API calls to the `NestServer`. 
+
+## SoftwareTestPLC
+This repo provides a server that can mimic the web page provided by the PLC hardware. It is extremely tightly coupled to the code on the PLC. While it is suspected the element ids that are used to reference each HTML element is directly related to the memory location it references, this remains untested and could change in the event of a web page change.
+
+The web page mimic is to allow for manual QA testing of the NestServer and NestMonitor without the need for PLC hardware. A user can run the server locally, point PLC calls to the server, and view/control the inputs and outputs of the PLC via the web page. In the future, backend logic may be added to allow for automated end-to-end testing.

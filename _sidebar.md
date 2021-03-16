@@ -21,4 +21,5 @@
 - NestMonitor
 - DroneAutomation
 - Documentation
+- SoftwareTestPLC
 - [:clipboard: Repository template](https://github.com/impress-msu/Documentation/wiki/Repository-Page-Template)
