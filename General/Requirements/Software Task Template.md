@@ -10,9 +10,9 @@
   - [[Documentation] Matching behavioral processes to implementation diagrams](#documentation-matching-behavioral-processes-to-implementation-diagrams)
 
 ## Purpose
-This template is to be used when creating GitHub issues. The purpose is to promote consistent and well documented project requirements. These are the smallest units of work, and they should relate one-to-one with GitHub's issues, with feature branches, and with pull requests. It is expected that there will be many requirements/issues, so management of these will be left to the [Project Board](https://github.com/orgs/impress-msu/projects) rather than this wiki.
+This template is to be used when creating software tasks and GitHub issues. These tasks and issues will behave much like project requirements. The purpose is to promote consistent and well documented project requirements. These are the smallest units of work, and they should relate one-to-one with GitHub's issues, with feature branches, and with pull requests. It is expected that there will be many requirements/tasks, so management of these will be left to the [Project Board](https://github.com/orgs/impress-msu/projects) rather than this wiki.
 
-Project requirements should provide value, be implementation independent _(mostly)_, and have defined completion criteria. These project requirements also have their own internal requirements indicating how they should be carried out and when they are considered complete.  
+Project requirements/tasks should provide value, be implementation independent _(mostly)_, and have defined completion criteria. These project tasks also have their own internal requirements indicating how they should be carried out and when they are considered complete.  
 
 ## Glossary
 | Term | Definition |
@@ -20,12 +20,12 @@ Project requirements should provide value, be implementation independent _(mostl
 | Name | Short descriptive name, should match related issue. |
 | Priority | Scale 0 - 4. `0:Break-in or critical`, `2:Implement when ready`, `4:Wish list`
 | Area of work | The general area of change or purpose.<br/> _Ex. Nest Wiki, Web Port, Power System API_ |
-| Client | The entity requesting the requirement or benefiting the most. |
+| Client | The entity requesting the requirement/task or benefiting the most. |
 | Desire | The behavior or functionality to be implemented |
 | Value | The reason and benefits of adding the desire |
 | Implementation requirement | A requirement that impacts how or when this feature should be implemented. |
 | Non-functional requirement | A requirement that cannot be captured by an automated test or short code scan.<br/> _Ex: timing, compatibility, maintainability, concurrency handling, data integrity_ |
-| Acceptance criteria | List of goals that can be checked either by running the behavior or by reading the code. Used to define a requirement as finished and are written in past-tense; passing and failing use-cases are a subset of these criteria.<br/> _Ex: returned values, UI test, documentation_ |
+| Acceptance criteria | List of goals that can be checked either by running the behavior or by reading the code. Used to define a task as finished and are written in past-tense; passing and failing use-cases are a subset of these criteria.<br/> _Ex: returned values, UI test, documentation_ |
 | Passing use-case | Expected set of inputs that trigger the functionality properly, and the expected output. |
 | Failing use-case | A set of inputs known to break the functionality or be rejected, and how the error should be handled. |
 
